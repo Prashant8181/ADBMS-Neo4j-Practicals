@@ -2,6 +2,9 @@
 
 This repository contains two practical assignments using Neo4j Cypher.
 
+# Syllabus Notes
+https://satisfying-fireplant-e9e.notion.site/Neo4j-Cypher-13fddf1ebc6880c28461f1a8b87c6284
+
 ## Files
 
 - `Practical-01-Library-Management/library_management.cypher`
